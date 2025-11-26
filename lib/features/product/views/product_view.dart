@@ -17,7 +17,6 @@ class ProductView extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    final viewModel = ProductViewModel();
     final product = ProductModel(
       name: '',
       description: '',

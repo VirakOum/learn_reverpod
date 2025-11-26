@@ -6,7 +6,7 @@ part of 'register_viewmodel.dart';
 // RiverpodGenerator
 // **************************************************************************
 
-String _$registerHash() => r'e845c75b33b9270b1bdacd49bfe0e32e2ae05067';
+String _$registerHash() => r'8b8514c31ce0187fafe562a7066647dcdf763d2f';
 
 /// Copied from Dart SDK
 class _SystemHash {

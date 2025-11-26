@@ -13,8 +13,9 @@ String _$chatBoxHash() => r'4112a3872874955469b7d9b06b4f7af0a6bd61fa';
 final chatBoxProvider = AutoDisposeFutureProvider<Box<String>>.internal(
   chatBox,
   name: r'chatBoxProvider',
-  debugGetCreateSourceHash:
-      const bool.fromEnvironment('dart.vm.product') ? null : _$chatBoxHash,
+  debugGetCreateSourceHash: const bool.fromEnvironment('dart.vm.product')
+      ? null
+      : _$chatBoxHash,
   dependencies: null,
   allTransitiveDependencies: null,
 );
@@ -28,19 +29,19 @@ String _$localChatSessionsHash() => r'937bb3a9402b51d815ff2272462b1769006e879e';
 @ProviderFor(localChatSessions)
 final localChatSessionsProvider =
     AutoDisposeFutureProvider<List<LocalChatSession>>.internal(
-  localChatSessions,
-  name: r'localChatSessionsProvider',
-  debugGetCreateSourceHash: const bool.fromEnvironment('dart.vm.product')
-      ? null
-      : _$localChatSessionsHash,
-  dependencies: null,
-  allTransitiveDependencies: null,
-);
+      localChatSessions,
+      name: r'localChatSessionsProvider',
+      debugGetCreateSourceHash: const bool.fromEnvironment('dart.vm.product')
+          ? null
+          : _$localChatSessionsHash,
+      dependencies: null,
+      allTransitiveDependencies: null,
+    );
 
 @Deprecated('Will be removed in 3.0. Use Ref instead')
 // ignore: unused_element
-typedef LocalChatSessionsRef
-    = AutoDisposeFutureProviderRef<List<LocalChatSession>>;
+typedef LocalChatSessionsRef =
+    AutoDisposeFutureProviderRef<List<LocalChatSession>>;
 String _$geminiHash() => r'5ab606b994c4000cfa566087d2e8279590b49d90';
 
 /// See also [gemini].
@@ -48,8 +49,9 @@ String _$geminiHash() => r'5ab606b994c4000cfa566087d2e8279590b49d90';
 final geminiProvider = AutoDisposeProvider<CustomGeminiProvider>.internal(
   gemini,
   name: r'geminiProvider',
-  debugGetCreateSourceHash:
-      const bool.fromEnvironment('dart.vm.product') ? null : _$geminiHash,
+  debugGetCreateSourceHash: const bool.fromEnvironment('dart.vm.product')
+      ? null
+      : _$geminiHash,
   dependencies: null,
   allTransitiveDependencies: null,
 );
@@ -64,8 +66,9 @@ String _$ai_localHash() => r'3aba140550a36a06bc6a979adb44883d3a4097dd';
 final ai_localProvider = AutoDisposeProvider<CustomLLMProvider>.internal(
   ai_local,
   name: r'ai_localProvider',
-  debugGetCreateSourceHash:
-      const bool.fromEnvironment('dart.vm.product') ? null : _$ai_localHash,
+  debugGetCreateSourceHash: const bool.fromEnvironment('dart.vm.product')
+      ? null
+      : _$ai_localHash,
   dependencies: null,
   allTransitiveDependencies: null,
 );
@@ -79,14 +82,14 @@ String _$selectedSessionHash() => r'1da57b92e2fa8cbaa60832aee6cd82682224924f';
 @ProviderFor(SelectedSession)
 final selectedSessionProvider =
     AutoDisposeNotifierProvider<SelectedSession, LocalChatSession>.internal(
-  SelectedSession.new,
-  name: r'selectedSessionProvider',
-  debugGetCreateSourceHash: const bool.fromEnvironment('dart.vm.product')
-      ? null
-      : _$selectedSessionHash,
-  dependencies: null,
-  allTransitiveDependencies: null,
-);
+      SelectedSession.new,
+      name: r'selectedSessionProvider',
+      debugGetCreateSourceHash: const bool.fromEnvironment('dart.vm.product')
+          ? null
+          : _$selectedSessionHash,
+      dependencies: null,
+      allTransitiveDependencies: null,
+    );
 
 typedef _$SelectedSession = AutoDisposeNotifier<LocalChatSession>;
 // ignore_for_file: type=lint

@@ -11,22 +11,6 @@
 part of 'app_router.dart';
 
 /// generated route for
-/// [AIChatScreen]
-class AIChatRoute extends PageRouteInfo<void> {
-  const AIChatRoute({List<PageRouteInfo>? children})
-    : super(AIChatRoute.name, initialChildren: children);
-
-  static const String name = 'AIChatRoute';
-
-  static PageInfo page = PageInfo(
-    name,
-    builder: (data) {
-      return const AIChatScreen();
-    },
-  );
-}
-
-/// generated route for
 /// [HomeView]
 class HomeRoute extends PageRouteInfo<void> {
   const HomeRoute({List<PageRouteInfo>? children})

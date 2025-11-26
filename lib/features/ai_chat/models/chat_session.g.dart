@@ -26,8 +26,9 @@ _LocalChatSession _$LocalChatSessionFromJson(Map<String, dynamic> json) =>
     _LocalChatSession(
       id: json['id'] as String,
       title: json['title'] as String,
-      history: (json['history'] as List<dynamic>)
-          .map((e) => ChatMessage.fromJson(e as Map<String, dynamic>)),
+      history: (json['history'] as List<dynamic>).map(
+        (e) => ChatMessage.fromJson(e as Map<String, dynamic>),
+      ),
       createdAt: DateTime.parse(json['created_at'] as String),
       updatedAt: DateTime.parse(json['updated_at'] as String),
     );
